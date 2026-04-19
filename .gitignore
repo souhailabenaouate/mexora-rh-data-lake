@@ -1,0 +1,19 @@
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers de données (Data Lake local)
+data_lake_mexora_rh/bronze/**/*.json
+data_lake_mexora_rh/silver/**/*.parquet
+data_lake_mexora_rh/gold/**/*.parquet
+*.csv
+*.json
+*.parquet
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers Jupyter
+.ipynb_checkpoints/
